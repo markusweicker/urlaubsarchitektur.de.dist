@@ -1,1 +1,1 @@
-# urlaubsarchitektur.dist
+Landingseite.
